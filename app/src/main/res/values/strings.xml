@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Safe Pass V5</string>
+    <string name="ver_dados">Ver Dados</string>
+    <string name="configura_es">Configurações</string>
+    <string name="usuario">Usuario:</string>
+    <string name="senha">Senha:</string>
+    <string name="entrar">Entrar</string>
+    <string name="digite_usuario">Digite Usuario</string>
+    <string name="digite_senha">Digite Senha</string>
+    <string name="usuario1">Usuario</string>
+    <string name="plataforma">Plataforma</string>
+    <string name="plataforma1">plataforma</string>
+    <string name="plataforma2">Plataforma</string>
+    <string name="conta">Conta</string>
+    <string name="senha2">Senha</string>
+    <string name="senha3">Senha</string>
+</resources>
